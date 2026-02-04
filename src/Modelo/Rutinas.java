@@ -8,4 +8,8 @@ public class Rutinas {
     public Rutinas(ArrayList<Ejercicios> listaEjercicios) {
         this.listaEjercicios = listaEjercicios;
     }
+
+    public void AgregarEjercicio(Ejercicios ejecicio){
+        listaEjercicios.add(ejecicio);
+    }
 }

@@ -6,6 +6,7 @@ public class Entrenador extends Usuario {
 
     private ArrayList<Rutinas> listaRutinas;
     private static ArrayList<Ejercicios> listaDeEjerciciosGeneral;
+    private static ArrayList<Cliente> listaClientes;
 
     public Entrenador(String idUsuario, String contrasena, String nombre){
         super(idUsuario, contrasena, nombre);
@@ -33,9 +34,24 @@ public class Entrenador extends Usuario {
         listaDeEjerciciosGeneral.add(NuevoEjercicio);
     }
 
+    //Agrega ejercicio a lista de rutinas
+    public void agregaEjercicioRutina (Rutinas rutina, Ejercicios ejercicio) {
+        rutina.AgregarEjercicio(ejercicio);
+    }
+
     //crea Cliente
     public Cliente nuevoCliente(String idUsuario, String contrasena, String nombre){
         Cliente cliente = new Cliente(idUsuario, contrasena, nombre);
         return cliente;
+    }
+
+    //Da rutinas al cliente
+    public void DarRutina (Cliente cliente, Rutinas rutina){
+        cliente.setRutinaActiva(rutina);
+    }
+
+    //Ver historial de rutinas de cliente
+    public ArrayList<Rutinas> verHistorialRutina (Cliente cliente){
+        return cliente.getListaRutinas();
     }
 }

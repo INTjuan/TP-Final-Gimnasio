@@ -1,6 +1,10 @@
 package Modelo;
 
+import java.util.ArrayList;
+
 public class Administrador extends Usuario {
+
+    private static ArrayList<Cliente> listaClientes;
 
     public Administrador(String idUsuario, String contrasena, String nombre) {
         super(idUsuario, contrasena, nombre);
@@ -19,4 +23,10 @@ public class Administrador extends Usuario {
         Entrenador entrenador = new Entrenador(idUsuario, contrasena, nombre);
         return entrenador;
     }
+
+    //Ver historial de rutinas de cliente
+    public ArrayList<Rutinas> verHistorialRutina (Cliente cliente){
+        return cliente.getListaRutinas();
+    }
+
 }

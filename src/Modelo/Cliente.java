@@ -10,6 +10,7 @@ public class Cliente extends Usuario {
 
     public Cliente(String idUsuario, String contrasena, String nombre){
         super(idUsuario, contrasena, nombre);
+        clases = 1;
     }
 
     public Rutinas getRutinaActiva() {
@@ -42,5 +43,7 @@ public class Cliente extends Usuario {
         }
         this.rutinaActiva = rutina;
     }
+
+
 
 }
